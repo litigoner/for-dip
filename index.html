@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Valentine's Letter for You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <div class="container-main">
+        <div class="letter-container">
+            <div class="letter-header">
+                <h1>My Dearest Dipika ❤️</h1>
+                <p class="date">Valentine's Day 2026</p>
+            </div>
+
+            <div class="letter-content">
+                <p>Happy Valentine's Day to the most beautiful soul in my life.</p>
+
+                <p>
+                    Every day with you feels like a blessing I never knew I deserved. Your smile brightens my darkest moments, and your love gives me strength when I feel weak.
+                </p>
+
+                <p>
+                    You are not just my partner, but my best friend, my safe place, and my greatest happiness. With you, even the simplest moments become magical memories. I am grateful for your love, your kindness, and the way you understand my heart without words.
+                </p>
+
+                <p>
+                    On this special day, I promise to stand by you, support your dreams, and love you more with each passing day. No matter where life takes us, my heart will always choose you.
+                </p>
+
+                <p style="font-style: italic; line-height: 2.2;">
+                    तिमी बिना मुटु WiFi जस्तै disconnect हुन्छ,<br>
+                    तिम्रो हाँसोले मेरो दिनभरि charge हुन्छ।<br>
+                    रिसाए पनि cute लाग्छ तिम्रो त्यो अनुहार,<br>
+                    तिमी नै हौ मेरो life को एक्लो superstar।
+                </p>
+
+                <p class="closing">
+                    Forever and always yours,<br>
+                    <span class="signature">Your Beloved Bijaya</span>
+                </p>
+            </div>
+
+            <button class="next-btn" onclick="showDialog()">💕 Next 💕</button>
+        </div>
+    </div>
+
+    <!-- Dialog Box -->
+    <div id="dialog" class="dialog hidden">
+        <div class="dialog-content">
+            <h2>Will you be my Valentine?</h2>
+            <p>❤️ 💕 ❤️</p>
+            <div class="button-container">
+                <button class="yes-btn" onclick="handleYes()">Yes! 💕</button>
+                <button class="no-btn" id="noBtn" onclick="runAwayNo()">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success" class="success hidden">
+        <div class="success-content">
+            <h1>🎉 YES! 🎉</h1>
+            <p class="excitement">You've made me the happiest person in the world!</p>
+            <div class="confetti" id="confetti"></div>
+            <p class="message">I love you so much, Dipika! ❤️💕❤️</p>
+            <button onclick="location.reload()" class="restart-btn">Start Over</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
